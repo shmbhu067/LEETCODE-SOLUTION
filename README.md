@@ -169,6 +169,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1927-sum-game](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/1927-sum-game) |
 | [2029-stone-game-ix](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/2029-stone-game-ix) |
 | [2409-count-days-spent-together](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/2409-count-days-spent-together) |
+| [2523-closest-prime-numbers-in-range](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 | [3014-minimum-number-of-pushes-to-type-word-i](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/3014-minimum-number-of-pushes-to-type-word-i) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3345-smallest-divisible-digit-product-i](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/3345-smallest-divisible-digit-product-i) |
@@ -509,6 +510,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1201-ugly-number-iii](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/1201-ugly-number-iii) |
+| [2523-closest-prime-numbers-in-range](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 | [3116-kth-smallest-amount-with-single-denomination-combination](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/3116-kth-smallest-amount-with-single-denomination-combination) |
 | [3348-smallest-divisible-digit-product-ii](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/3348-smallest-divisible-digit-product-ii) |
 | [3411-maximum-subarray-with-equal-products](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/3411-maximum-subarray-with-equal-products) |
@@ -725,4 +727,16 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/0215-kth-largest-element-in-an-array) |
+## Primality Test
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
+## Sieve Theory
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
+## Prime Number Sieve
+|  |
+| ------- |
+| [2523-closest-prime-numbers-in-range](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
 <!---LeetCode Topics End-->
