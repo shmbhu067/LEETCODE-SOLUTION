@@ -148,6 +148,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/0189-rotate-array) |
 | [0231-power-of-two](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/0231-power-of-two) |
 | [0268-missing-number](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/0268-missing-number) |
+| [0319-bulb-switcher](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/0319-bulb-switcher) |
 | [0371-sum-of-two-integers](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/0371-sum-of-two-integers) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
@@ -739,4 +740,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [2523-closest-prime-numbers-in-range](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/2523-closest-prime-numbers-in-range) |
+## Brainteaser
+|  |
+| ------- |
+| [0319-bulb-switcher](https://github.com/shmbhu067/LEETCODE-SOLUTION/tree/master/0319-bulb-switcher) |
 <!---LeetCode Topics End-->
